@@ -18,14 +18,14 @@ interface CounterProps {
 
 
 const Counter: React.FC<CounterProps> = ({ meal }) => {
-  const { addItem, removeItem } = useContext(cartContext);
+  const { dispatchCart } = useContext(cartContext);
 
   const handleAdd = () => {
-    addItem(meal)
+    dispatchCart({ type: 'ADD_ITEM', meal })
   }
 
   const handleRemove = () => {
-    removeItem(meal)
+    dispatchCart({ type: 'REMOVE_ITEM', meal })
   }
 
   return (

@@ -9,13 +9,16 @@ interface CartItem {
   image: string;
 }
 
+type CartAction =
+  | { type: 'ADD_ITEM'; meal: CartItem }
+  | { type: 'REMOVE_ITEM'; meal: CartItem }
+  | { type: 'CLEAR_CART' }
+
 const cartContext = React.createContext({
   items: [] as CartItem[],
   totalCount: 0,
   totalPrice: 0,
-  addItem: (item: CartItem) => {},
-  removeItem: (item: CartItem) => {},
-  clearCart: () => {},
+  dispatchCart: (action: CartAction) => {},
 });
 
 export default cartContext;

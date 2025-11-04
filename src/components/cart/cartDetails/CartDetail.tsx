@@ -7,7 +7,7 @@ import Meal from "@/components/meals/meal/Meal"
 import Confirm from "@/components/UI/confirm/Confirm"
 
 const CartDetails: React.FC = () => {
-  const { items, clearCart } = useContext(cartContext)
+  const { items, dispatchCart } = useContext(cartContext)
 
   const [showConfirm, setShowConfirm] = useState(false)
 
@@ -17,7 +17,7 @@ const CartDetails: React.FC = () => {
   }
 
   const handleDeleteClick = () => {
-    clearCart()
+    dispatchCart({ type: 'CLEAR_CART' })
     setShowConfirm(false)
   }
 
