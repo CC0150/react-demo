@@ -1,0 +1,32 @@
+.Bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 30rem;
+  display: flex;
+  justify-content: space-between;
+  width: 700rem;
+  height: 80rem;
+  background-color: #333;
+  margin: auto;
+  border-radius: 40rem;
+  z-index: 100;
+}
+
+.Price {
+  display: flex;
+  align-items: center;
+  margin-left: 50rem;
+  font-size: 36rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.Button {
+  width: 200rem;
+  height: 80rem;
+  background-color: #FCBF49;
+  font-size: 32rem;
+  border-radius: 40rem;
+  border: none;
+}

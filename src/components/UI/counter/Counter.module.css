@@ -1,0 +1,34 @@
+.Counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Add,
+.Sub {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  border: none;
+  border-radius: 50%;
+  height: 38rem;
+  width: 38rem;
+  background-color: #FCBF49;
+  line-height: 40rem;
+  font-size: 48rem;
+  padding: 0;
+}
+
+.Sub {
+  border: 1px solid #000;
+  background-color: #fff;
+}
+
+
+
+.Count {
+  margin: 0 10rem;
+  font-size: 28rem;
+  line-height: 28rem;
+}

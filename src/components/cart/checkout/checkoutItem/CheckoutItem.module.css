@@ -1,0 +1,33 @@
+.CheckoutItem {
+  display: flex;
+  align-items: center;
+  padding: 20rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.Image {
+  width: 140rem;
+}
+
+.Image img {
+  width: 100%;
+}
+
+h2 {
+  font-size: 26rem;
+  font-weight: bold;
+}
+
+.Desc {
+  flex: auto;
+  margin-left: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.Detail {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40rem;
+}

@@ -1,0 +1,10 @@
+.Search {
+  position: fixed;
+  left: 0;
+  right: 0;
+  height: 100rem;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

@@ -1,0 +1,71 @@
+.Cart {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 30rem;
+  display: flex;
+  justify-content: space-between;
+  width: 700rem;
+  height: 80rem;
+  background-color: #333;
+  margin: auto;
+  border-radius: 40rem;
+  z-index: 100;
+}
+
+.Icon {
+  width: 80rem;
+  position: absolute;
+  bottom: -7rem;
+  left: -1rem;
+}
+
+.Icon img {
+  width: 100%;
+}
+
+.TotalCount {
+  position: absolute;
+  right: -10rem;
+  height: 36rem;
+  width: 36rem;
+  line-height: 36rem;
+  text-align: center;
+  font-size: 22rem;
+  font-weight: bold;
+  color: #fff;
+  background-color: #f00;
+  border-radius: 50%;
+}
+
+.TotalPrice {
+  display: flex;
+  align-items: center;
+  margin-left: 120rem;
+  font-size: 36rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.Checkout {
+  width: 200rem;
+  height: 80rem;
+  background-color: #FCBF49;
+  font-size: 32rem;
+  border-radius: 40rem;
+  border: none;
+}
+
+.Disabled {
+  background-color: #777;
+  color: #ccc;
+}
+
+.NoMeal {
+  display: flex;
+  align-items: center;
+  margin-left: 120rem;
+  font-size: 36rem;
+  font-weight: bold;
+  color: #aaa;
+}

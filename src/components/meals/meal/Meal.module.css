@@ -1,0 +1,38 @@
+.Meal {
+  border-bottom: 1px #f2f2f2 solid;
+  display: flex;
+}
+
+.Description {
+  font-size: 30rem;
+  color: #999;
+  margin-bottom: 30rem;
+}
+
+.Price {
+  font-size: 35rem;
+  font-weight: bold;
+  color: black;
+  margin-right: 10rem;
+}
+
+.Content {
+  flex: auto;
+  padding: 10rem;
+}
+
+.ImageBox {
+  width: 260rem;
+  height: 260rem;
+}
+
+img {
+  width: 100%;
+}
+
+.PriceAndCount {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 40rem;
+}

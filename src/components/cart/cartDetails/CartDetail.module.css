@@ -1,0 +1,32 @@
+.CartDetails {
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  bottom: 0;
+  background-color: #fff;
+  width: 750rem;
+  max-height: 80vh;
+  padding-bottom: 120rem;
+  border-top-left-radius: 40rem;
+  border-top-right-radius: 40rem;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 30rem;
+}
+
+.Title {
+  font-size: 32rem;
+  font-weight: bold;
+}
+
+.ClearCart {
+  font-size: 24rem;
+  color: #999;
+}
+
+.CartItems {
+  overflow: auto;
+}
