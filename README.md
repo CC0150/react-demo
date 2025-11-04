@@ -1,50 +1,59 @@
-# React + TypeScript + Vite
+# 餐饮管理系统前端
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+这是一个基于React和TypeScript开发的前端练习案例。
 
-Currently, two official plugins are available:
+## 项目简介
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+该案例提供餐品浏览、搜索和购物车管理功能，帮助用户方便地查看菜单、搜索餐品并管理购物车。
 
-## Expanding the ESLint configuration
+## 技术栈
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+- React 18+
+- TypeScript
+- Vite
+- CSS Modules
+- Context API + useReducer
 
-- Configure the top-level `parserOptions` property like this:
+## 核心功能
 
-```js
-export default tseslint.config({
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
+- 餐品列表展示
+- 实时搜索功能
+- 购物车管理（添加商品、查看详情、清空购物车）
+- 响应式设计
+
+## 快速开始
+
+### 安装依赖
+```bash
+npm install
 ```
 
-- Replace `tseslint.configs.recommended` to `tseslint.configs.recommendedTypeChecked` or `tseslint.configs.strictTypeChecked`
-- Optionally add `...tseslint.configs.stylisticTypeChecked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and update the config:
-
-```js
-// eslint.config.js
-import react from 'eslint-plugin-react'
-
-export default tseslint.config({
-  // Set the react version
-  settings: { react: { version: '18.3' } },
-  plugins: {
-    // Add the react plugin
-    react,
-  },
-  rules: {
-    // other rules...
-    // Enable its recommended rules
-    ...react.configs.recommended.rules,
-    ...react.configs['jsx-runtime'].rules,
-  },
-})
+### 运行项目
+```bash
+npm run dev
 ```
+
+### 构建项目
+```bash
+npm run build
+```
+
+## 项目结构
+
+```
+src/
+├── components/    # React组件
+├── data/          # 数据文件
+├── store/         # 状态管理
+├── App.tsx        # 应用主组件
+└── main.tsx       # 入口文件
+```
+
+## 使用说明
+
+1. 在首页浏览餐品列表
+2. 使用搜索框查找特定餐品
+3. 点击餐品卡片上的按钮添加到购物车
+4. 点击右下角购物车图标查看详情
+5. 在购物车详情页可清空购物车
+6. 可点击购物车去结算
