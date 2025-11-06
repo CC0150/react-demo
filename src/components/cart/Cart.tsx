@@ -1,11 +1,11 @@
-import { memo, useContext, useState } from "react"
+import { memo, useState } from "react"
 import classes from './Cart.module.css'
-import cartContext from "@/store/cartStore"
+import useCartStore from "@/store/cartStore"
 import CartDetails from "./cartDetails/CartDetail"
 import Checkout from "./checkout/Checkout"
 
 const Cart: React.FC = () => {
-  const { totalCount, totalPrice } = useContext(cartContext);
+  const { totalCount, totalPrice } = useCartStore();
 
   const [ShowDetails, setShowDetails] = useState(false)
   const [ShowCheckout, setShowCheckout] = useState(false)

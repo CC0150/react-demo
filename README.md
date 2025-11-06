@@ -12,7 +12,7 @@
 - TypeScript
 - Vite
 - CSS Modules
-- Context API + useReducer
+- Zustand
 
 ## 核心功能
 

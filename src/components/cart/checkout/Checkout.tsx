@@ -1,8 +1,8 @@
-import { memo, useContext } from "react"
+import { memo } from "react"
 import classes from './Checkout.module.css'
 import { createPortal } from "react-dom"
 import { LeftOutlined } from "@ant-design/icons"
-import cartContext from "@/store/cartStore"
+import useCartStore from "@/store/cartStore"
 import CheckoutItem from "./checkoutItem/CheckoutItem"
 import Bar from "./bar/Bar"
 
@@ -14,7 +14,7 @@ const checkout = document.getElementById('checkout') as HTMLElement
 
 const Checkout: React.FC<CheckoutProps> = ({ onClose }) => {
 
-  const { totalPrice, items } = useContext(cartContext)
+  const { totalPrice, items } = useCartStore()
 
   return createPortal(
     <div className={classes.Checkout}>

@@ -1,13 +1,13 @@
-import { memo, useContext, useState } from "react"
+import { memo, useState } from "react"
 import classes from './CartDetail.module.css'
 import Backdrop from "@/components/UI/backdrop/Backdrop"
 import { DeleteOutlined } from "@ant-design/icons"
-import cartContext from "@/store/cartStore"
+import useCartStore from "@/store/cartStore"
 import Meal from "@/components/meals/meal/Meal"
 import Confirm from "@/components/UI/confirm/Confirm"
 
 const CartDetails: React.FC = () => {
-  const { items, dispatchCart } = useContext(cartContext)
+  const { items, clearCart } = useCartStore()
 
   const [showConfirm, setShowConfirm] = useState(false)
 
@@ -17,7 +17,7 @@ const CartDetails: React.FC = () => {
   }
 
   const handleDeleteClick = () => {
-    dispatchCart({ type: 'CLEAR_CART' })
+    clearCart()
     setShowConfirm(false)
   }
 

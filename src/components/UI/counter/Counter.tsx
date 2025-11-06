@@ -1,7 +1,7 @@
-import { memo, useContext } from "react"
+import { memo } from "react"
 import classes from './Counter.module.css'
 import { MinusCircleOutlined } from '@ant-design/icons';
-import cartContext from "@/store/cartStore";
+import useCartStore from "@/store/cartStore";
 
 interface Meal {
   id: number
@@ -18,14 +18,15 @@ interface CounterProps {
 
 
 const Counter: React.FC<CounterProps> = ({ meal }) => {
-  const { dispatchCart } = useContext(cartContext);
+
+  const { addItem, removeItem } = useCartStore();
 
   const handleAdd = () => {
-    dispatchCart({ type: 'ADD_ITEM', meal })
+    addItem(meal);
   }
 
   const handleRemove = () => {
-    dispatchCart({ type: 'REMOVE_ITEM', meal })
+    removeItem(meal);
   }
 
   return (
